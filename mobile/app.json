@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "iz code · Isaac",
+    "slug": "izcode-portfolio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1C1F24",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1C1F24"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#1C1F24"
+      },
+      "package": "com.izcode.portfolio"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.izcode.portfolio"
+    },
+    "web": { "favicon": "./assets/logo.png" }
+  }
+}

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isaac · iz code | Desenvolvedor, IA e Automação de Sites</title>
+  <meta name="claude:search" content="Portfólio pessoal de um desenvolvedor focado em IA e automação de sites, com tema escuro e verde neon. Mostra foto, terminal interativo, skills com filtros, projetos publicados, vídeos e formulário de contato." />
+  <meta name="description" content="Portfólio de Isaac (iz code): estudante de Licenciatura em Computação, experiência profissional com IA e especialista em automação de sites com Python, React Native, Flask, Django, SQL e Power BI." />
+  <meta name="theme-color" content="#1C1F24" />
+  <meta property="og:title" content="Isaac · iz code — Portfólio" />
+  <meta property="og:description" content="IA, automação de sites e desenvolvimento web e mobile." />
+  <meta property="og:image" content="assets/isaac.jpg" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#inicio" class="brand"><img src="assets/logo.png" alt="Logo iz" /> <span>iz<b>code</b></span></a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#skills">Skills</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#contato" class="btn-sm">Contato</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-text reveal">
+        <span class="tag">● Disponível para projetos</span>
+        <h1>Olá, eu sou <span class="hl">Isaac</span>.</h1>
+        <h2 class="typed" data-words='["Desenvolvedor com IA","Especialista em automação de sites","Python · React Native · Flask","Estudante de Computação"]'></h2>
+        <p class="lead">Transformo processos manuais em sistemas automáticos e crio sites e apps que resolvem problemas reais, com Inteligência Artificial no centro do que faço.</p>
+        <div class="cta">
+          <a href="#projetos" class="btn">Ver projetos</a>
+          <a href="#contato" class="btn ghost">Fale comigo</a>
+          <a href="#contato" class="btn ghost btn-wa" data-wa target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>WhatsApp</a>
+        </div>
+        <div class="socials">
+          <a href="https://instagram.com/izac.rl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>@izac.rl</a>
+          <a href="https://instagram.com/izaccode" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8.7 17.3 3.4 12l5.3-5.3 1.4 1.4L6.2 12l3.9 3.9-1.4 1.4zm6.6 0-1.4-1.4 3.9-3.9-3.9-3.9 1.4-1.4 5.3 5.3-5.3 5.3z"/></svg>@izaccode</a>
+        </div>
+      </div>
+
+      <div class="hero-photo reveal" id="tilt">
+        <div class="photo-frame">
+          <img src="assets/isaac.jpg" alt="Foto de Isaac" />
+          <div class="photo-shine"></div>
+        </div>
+        <div class="float-card fc1"><b>7º</b><small>período</small></div>
+        <div class="float-card fc2"><b>IA</b><small>experiência profissional</small></div>
+        <div class="float-card fc3"><b>&lt;/&gt;</b><small>automação</small></div>
+      </div>
+    </section>
+
+    <!-- SOBRE / TERMINAL INTERATIVO -->
+    <section id="sobre" class="section">
+      <h3 class="section-title reveal"><span>01.</span> Sobre mim</h3>
+      <div class="about-grid">
+        <div class="about-cards reveal">
+          <div class="about-tabs" role="tablist">
+            <button class="active" data-tab="quem">Quem sou</button>
+            <button data-tab="formacao">Formação</button>
+            <button data-tab="experiencia">Experiência</button>
+          </div>
+          <div class="tab-panel active" id="tab-quem">
+            <p>Sou o <b>Isaac</b>, criador do <b class="hl">iz code</b>. Gosto de pegar tarefas repetitivas e transformá-las em automações inteligentes que economizam tempo e dinheiro.</p>
+            <p>Desenvolvo sites, aplicativos mobile, dashboards e robôs de automação, sempre buscando um resultado profissional, rápido e fácil de usar.</p>
+          </div>
+          <div class="tab-panel" id="tab-formacao">
+            <p><b>Licenciatura em Computação</b>, cursando o <b class="hl">7º período</b>.</p>
+            <p>Formação que une tecnologia e didática: além de programar, sei explicar e ensinar soluções de forma clara para clientes e equipes.</p>
+          </div>
+          <div class="tab-panel" id="tab-experiencia">
+            <ul class="check">
+              <li>Experiência profissional com <b>Inteligência Artificial</b></li>
+              <li>Especialista em <b>automação de sites</b> e processos web</li>
+              <li>Sites publicados em produção na Vercel</li>
+              <li>Dashboards e análise de dados com Power BI, Excel e SQL</li>
+            </ul>
+          </div>
+          <div class="stats">
+            <div><b data-count="7">0</b><span>º período</span></div>
+            <div><b data-count="10">0</b><span>tecnologias</span></div>
+            <div><b data-count="2">0</b><span>sites no ar</span></div>
+          </div>
+        </div>
+
+        <div class="terminal reveal" aria-label="Terminal interativo">
+          <div class="term-bar"><i></i><i></i><i></i><span>isaac@izcode: ~</span></div>
+          <div class="term-body" id="term-body"></div>
+          <form class="term-input" id="term-form" autocomplete="off">
+            <span class="prompt">$</span><input id="term-in" placeholder="digite help e aperte Enter" aria-label="Comando" />
+          </form>
+          <div class="term-hints">
+            <button data-cmd="whoami">whoami</button><button data-cmd="skills">skills</button><button data-cmd="projetos">projetos</button><button data-cmd="contato">contato</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h3 class="section-title reveal"><span>02.</span> Stack & habilidades</h3>
+      <div class="filters reveal">
+        <button class="active" data-filter="all">Todas</button>
+        <button data-filter="dev">Desenvolvimento</button>
+        <button data-filter="web">Web & Mobile</button>
+        <button data-filter="dados">Dados</button>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <h3 class="section-title reveal"><span>03.</span> Projetos no ar</h3>
+      <p class="muted reveal">Clique e acesse os sites funcionando agora.</p>
+      <div class="projects">
+        <article class="project reveal">
+          <div class="project-preview">
+            <div class="browser"><i></i><i></i><i></i><span>financas-iota-amber.vercel.app</span></div>
+            <div class="mock mock-fin">
+              <div class="m-row"><div class="m-card"><small>Saldo</small><b>R$ 4.820</b></div><div class="m-card"><small>Receitas</small><b class="up">+12%</b></div></div>
+              <div class="m-chart"><span style="height:40%"></span><span style="height:65%"></span><span style="height:50%"></span><span style="height:80%"></span><span style="height:60%"></span><span style="height:90%"></span></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="chip">Finanças</span>
+            <h4>Controle Financeiro</h4>
+            <p>Site para organizar receitas, despesas e saldo de forma simples e visual, acessível pelo celular ou computador.</p>
+            <div class="stack"><span>JavaScript</span><span>HTML/CSS</span><span>Vercel</span></div>
+            <a class="btn" href="https://financas-iota-amber.vercel.app" target="_blank" rel="noopener">Acessar site ↗</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-preview">
+            <div class="browser"><i></i><i></i><i></i><span>oracaoidm-fwih.vercel.app</span></div>
+            <div class="mock mock-church">
+              <div class="m-cross">✝</div>
+              <b>Pedidos de oração</b>
+              <div class="m-line"></div><div class="m-line short"></div>
+              <div class="m-pill">Enviar pedido</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="chip">Igrejas</span>
+            <h4>Site para Igrejas</h4>
+            <p>Plataforma para igrejas com espaço de oração e comunicação com a comunidade, pronta para ser personalizada para cada ministério.</p>
+            <div class="stack"><span>Web</span><span>Responsivo</span><span>Vercel</span></div>
+            <a class="btn" href="https://oracaoidm-fwih.vercel.app/" target="_blank" rel="noopener">Acessar site ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- VÍDEOS -->
+    <section id="videos" class="section">
+      <h3 class="section-title reveal"><span>04.</span> Vídeos editados</h3>
+      <p class="muted reveal">Edições e conteúdos produzidos por mim.</p>
+      <div class="videos-grid" id="videos-grid"></div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <h3 class="section-title reveal"><span>05.</span> Vamos trabalhar juntos?</h3>
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="lead">Precisa de um site, um app, um dashboard ou de automatizar uma tarefa? Me mande uma mensagem e eu respondo o mais rápido possível.</p>
+          <div class="contact-links">
+            <a href="#contato" data-wa target="_blank" rel="noopener" class="wa-card">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>
+              <span><b>Fale comigo no WhatsApp</b><small>Resposta rápida · (86) 98857-0543</small></span>
+            </a>
+            <a href="https://instagram.com/izac.rl" target="_blank" rel="noopener" class="ig"><b>@izac.rl</b><small>Instagram pessoal</small></a>
+            <a href="https://instagram.com/izaccode" target="_blank" rel="noopener" class="ig"><b>@izaccode</b><small>Instagram profissional</small></a>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form reveal">
+          <label>Nome<input name="nome" required maxlength="80" /></label>
+          <label>E-mail ou WhatsApp<input name="contato" required maxlength="120" /></label>
+          <label>Tipo de projeto
+            <select name="tipo">
+              <option>Site / Landing page</option>
+              <option>Automação de sites</option>
+              <option>Aplicativo mobile</option>
+              <option>Dashboard / Power BI</option>
+              <option>Solução com IA</option>
+              <option>Outro</option>
+            </select>
+          </label>
+          <label>Mensagem<textarea name="mensagem" rows="4" required maxlength="2000"></textarea></label>
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button class="btn" type="submit">Enviar mensagem</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/logo.png" alt="" />
+    <p>© <span id="year"></span> Isaac · iz code. Feito com Python, Flask e JavaScript.</p>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="#contato" class="wa-float" data-wa target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" title="Conversar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>
+  </a>
+
+  <!-- Ícone do WhatsApp (reutilizado pelos botões) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ico-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.43 9.43 0 0 1-4.8-1.32l-.35-.2-3.57.93.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.24 9.43-9.44 9.43zm8.03-17.47A11.3 11.3 0 0 0 12.05.7C5.79.7.7 5.79.7 12.04c0 2 .52 3.95 1.52 5.67L.6 23.3l5.73-1.5a11.33 11.33 0 0 0 5.71 1.46h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.31-8.02z"/></symbol>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
