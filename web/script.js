@@ -35,8 +35,9 @@ const SKILLS = [
 - YouTube:        { titulo: "Meu vídeo", descricao: "YouTube", youtube: "ID_DO_VIDEO", formato: "horizontal" }
   - Instagram Reel: { titulo: "Reel", descricao: "Instagram", instagram: "https://www.instagram.com/reel/CODIGO/" }
    formato: "vertical" (padrão, 9:16) ou "horizontal" (16:9)                                        */
-const VIDEOS = [{ titulo: "Alimentos compensatórios", descricao: "Vídeo editado", src: "videos/alimentos_compensatorios_editado.mp4" },
-  { titulo: "Alimentos compensatórios", descricao: "Vídeo editado", src: "videos/ultimo.mp4"},
+const VIDEOS = [
+  { titulo: "Alimentos compensatórios", descricao: "Reels", instagram: "https://www.instagram.com/reel/DgbgfHQxEhD/" },
+  { titulo: "Edição dinâmica", descricao: "Reels", instagram: "https://www.instagram.com/reel/Dgbf9sdRDVO/" },,
 ];
 
 const PROJETOS = [
